@@ -1,0 +1,62 @@
+body{
+    background-color: rgb(161, 161, 161);
+
+}
+
+
+header{
+    background-image: url(4K-Black-Background-Design-HD-Wallpapers-40664.jpg);
+    color: rgb(131, 131, 131);
+    text-align: center;
+    padding-top: 10px;
+    height: 90px;
+    font-size: 50px;
+    border-radius: 30px;
+        box-shadow: 4px 4px 10px black;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+div.mycontainer {
+  width:100%;
+ 
+}
+div.mycontainer div {
+  width:33%;  
+  float:left;
+     box-shadow: 2px 2px 10px black;
+}
+
+
+div{
+    background-color: rgb(112, 112, 112);
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 20px;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+
+
+h2:hover {
+  background-color: rgb(134, 134, 134) ;
+ border-radius: 30px;
+ margin-left: 10px;
+ margin-right: 10px;
+}
+
+h2:hover{
+    color: rgb(20, 20, 20);
+}
+
+
+a {
+    color: rgb(187, 187, 187);
+  text-decoration: none; 
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
